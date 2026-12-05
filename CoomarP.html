@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Parmeshwar (Peter) Coomar, Dean of Applied Science and Engineering Technology at Monroe County Community College.">
+<style>:root{color-scheme:light}*{box-sizing:border-box}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Parmeshwar Coomar</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+/* Layout: engineering-drawing sheet. Hero with a title block, then a labelled left column beside content. */
+:root{--bg:#f3f5f6;--panel:#ffffff;--fg:#14222e;--muted:#52636f;--line:#c3ced5;--blue:#0f4c75;--on-blue:#f2f7fa;--on-blue-muted:#b9d0e0;--grid:rgba(255,255,255,.09);--accent:#b8480f;
+--display:"Barlow Condensed","Arial Narrow",sans-serif;--body:"Source Sans 3",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e171e;--panel:#15222c;--fg:#e6edf2;--muted:#9db0bd;--line:#2c3f4d;--blue:#12395a;--accent:#f08a4b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e171e;--panel:#15222c;--fg:#e6edf2;--muted:#9db0bd;--line:#2c3f4d;--blue:#12395a;--accent:#f08a4b;color-scheme:dark}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--fg);font:400 1.0625rem/1.6 var(--body)}
+.wrap{max-width:66rem;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.hero{background-color:var(--blue);color:var(--on-blue);margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:env(safe-area-inset-top,0px);
+background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:28px 28px}
+nav{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;padding-block:1.1rem;justify-content:flex-end;font:600 1rem var(--display);letter-spacing:.09em;text-transform:uppercase}
+nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+.intro{padding-block:3rem 3.5rem;display:grid;gap:2.5rem}
+h1{font-size:clamp(2.5rem,10vw,7rem);font-weight:700;text-transform:uppercase;letter-spacing:.005em}
+.legal{font-size:1.15rem;color:var(--on-blue-muted);margin-top:.5rem}
+.lede{font:500 clamp(1.5rem,3vw,2rem)/1.25 var(--display);max-width:34ch;margin-top:1.5rem}
+.block{display:grid;grid-template-columns:repeat(4,1fr);border:1.5px solid var(--on-blue-muted)}
+.block div{padding:.8rem 1rem;border-left:1px solid var(--on-blue-muted);min-width:0}
+.block div:first-child{border-left:0}
+.block span{display:block;font:600 .85rem var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--on-blue-muted)}
+@media (max-width:760px){.block{grid-template-columns:1fr 1fr}.block div:nth-child(3){border-left:0}.block div:nth-child(n+3){border-top:1px solid var(--on-blue-muted)}}
+section{padding-block:4rem;border-bottom:1px solid var(--line);display:grid;grid-template-columns:14rem minmax(0,1fr);gap:1.5rem 3rem}
+@media (max-width:760px){section{grid-template-columns:minmax(0,1fr);padding-block:2.75rem}}
+h2{font-size:2.1rem;font-weight:600;text-transform:uppercase;border-top:4px solid var(--accent);padding-top:.6rem;align-self:start}
+h3{font-size:1.55rem;font-weight:600}
+.stack{display:grid;gap:2.25rem;min-width:0}
+.prose{max-width:65ch;display:grid;gap:1rem}
+.wins{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.wins div{background:var(--panel);padding:1.25rem}
+.wins b{display:block;font:700 2.4rem/1 var(--display);color:var(--accent);margin-bottom:.5rem}
+.tbl{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:.75rem .75rem .75rem 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 .9rem var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+th:last-child,td:last-child{text-align:right;padding-right:0;width:11rem}
+td:first-child{width:5.5rem;white-space:nowrap;color:var(--muted)}
+.job{display:grid;gap:.35rem}
+.when{color:var(--muted);font-variant-numeric:tabular-nums}
+.job p{max-width:65ch}
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1.75rem}
+.tags{display:flex;flex-wrap:wrap;gap:.6rem;padding:0;margin:0;list-style:none}
+.tags li{border:1px solid var(--line);background:var(--panel);padding:.3rem .8rem}
+.mail{display:flex;flex-wrap:wrap;gap:.75rem 1rem;align-items:center;font:600 clamp(1.5rem,4vw,2.4rem) var(--display)}
+.mail span{overflow-wrap:anywhere;user-select:all}
+button{font:600 1rem var(--display);letter-spacing:.08em;text-transform:uppercase;background:var(--fg);color:var(--bg);border:0;padding:.55rem 1rem;cursor:pointer}
+@media (max-width:560px){thead{display:none}table,tbody,tr,td{display:block}tr{padding:.85rem 0;border-bottom:1px solid var(--line)}td{border:0;padding:0}td:first-child{width:auto}td:last-child{text-align:left;width:auto;font-weight:600}}
+footer{padding-block:2rem;color:var(--muted);font-size:.95rem}
+</style>
+</head>
+<body>
+
+<header class="hero">
+ <div class="wrap">
+  <nav aria-label="Sections"><a href="#about">About</a><a href="#nuclear">Nuclear program</a><a href="#news">News</a><a href="#grants">Grants</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+  <div class="intro">
+   <div>
+    <h1>Parmeshwar Coomar</h1>
+    <p class="legal">Peter Coomar</p>
+    <p class="lede">Dean of the Applied Science and Engineering Technology Division at Monroe County Community College</p>
+   </div>
+   <div class="block">
+    <div><span>Location</span>Monroe, Michigan</div>
+    <div><span>Dean since</span>2006</div>
+    <div><span>Discipline</span>Industrial and manufacturing engineering</div>
+    <div><span>Focus</span>Higher education, teaching, public speaking</div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<main class="wrap">
+ <section id="about">
+  <h2>About</h2>
+  <div class="stack">
+   <div class="prose">
+    <p>I am goal oriented and I value hard work and honesty.</p>
+    <p>I lead the faculty and staff of the Applied Sciences and Engineering Technology Division, formerly the Industrial Technology Division. My background spans automotive production, energy auditing, ergonomics consulting and more than a decade of teaching engineering technology.</p>
+   </div>
+   <div class="wins">
+    <div><b>$17M</b>Moved the department into a new $17 million facility in fall 2013.</div>
+    <div><b>New programs</b>Worked closely with faculty to institute programs in nuclear engineering, nondestructive testing and renewable energies.</div>
+    <div><b>2019</b>Instituted a new Maker Space facility at the college.</div>
+   </div>
+  </div>
+ </section>
+
+ <section id="nuclear">
+  <h2>Nuclear program</h2>
+  <div class="stack">
+   <div class="prose">
+    <h3>Co-founding Michigan’s first Nuclear Engineering Technology program</h3>
+    <p>I was one of the co-founders, with DTE Energy, of the Nuclear Engineering Technology program at Monroe County Community College, the first in the state.</p>
+    <p>The college and DTE announced the program in 2011 to meet the region’s need for skilled nuclear power professionals, including at DTE’s Fermi 2 plant. The college had previously offered the training through Lakeland Community College in Ohio, which granted the degree.</p>
+    <p>DTE employees were instrumental in creating the curriculum, and a $200,000 federal earmark sponsored by U.S. Rep. John D. Dingell helped fund the effort.</p>
+    <p>Students earn an associate of applied science degree. The program is based on the Nuclear Uniform Curriculum Program administered by the Nuclear Energy Institute.</p>
+    <p class="when">Program background: <a href="https://www.cbsnews.com/detroit/news/mccc-dte-to-begin-nuclear-engineering-technology-program/">CBS Detroit, 2011</a> · <a href="https://www.monroeccc.edu/news/2021/monroe-county-community-college-celebrates-10th-anniversary-of-developing-skills-for-in">10th anniversary, 2021</a> · <a href="https://www.monroeccc.edu/news/2025/dte-energys-chief-nuclear-officer-to-discuss-future-of-industry-at-mccc-nuclear-tech">Open house release, 2025</a></p>
+   </div>
+  </div>
+ </section>
+
+ <section id="news">
+  <h2>News</h2>
+  <div class="stack">
+   <article class="job"><p class="when">July 2026</p><h3>Free energy audits for regional manufacturers</h3><p>The college announced industrial assessments through the U.S. Department of Energy program, with about $500,000 over three years. I described it as “experiential learning at its best.”</p><p class="when">Source: <a href="https://www.monroeccc.edu/news/2026/mccc-offering-free-energy-audits-and-industrial-assessments-to-regional-manufacturers?type=main">Monroe County Community College</a></p></article>
+   <article class="job"><p class="when">February 2025</p><h3>Testimony on nuclear power</h3><p>Testified before the State Legislature on the value of nuclear power for clean energy generation.</p><p class="when">Source: <a href="https://www.monroeccc.edu/sites/default/files/ASET-TU-Fall25_0.pdf">ASET Tech Update, Fall 2025 (PDF)</a></p></article>
+   <article class="job"><p class="when">April 2021</p><h3>$250,000 for workforce development</h3><p>An H-1B One Workforce grant to develop automation and robotics courses, with me in charge of implementation.</p><p class="when">Source: <a href="https://mcccagora.com/2021/04/01/mccc-granted-250k-for-workforce-development/">The Agora</a></p></article>
+   <article class="job"><p class="when">September 2020</p><h3>Second NSF grant in under three years</h3><p>The college joined a University of Michigan-led study of welding technology students, with me leading its part of the project.</p><p class="when">Source: <a href="https://www.monroeccc.edu/news/2020/mccc-secures-second-nsf-grant-in-less-than-three-years">Monroe County Community College</a></p></article>
+   <article class="job"><p class="when">September 2020</p><h3>Research team announced</h3><p>University of Michigan named me a co-PI alongside colleagues from Wayne State University and Macomb Community College.</p><p class="when">Source: <a href="https://ioe.engin.umich.edu/2020/09/15/joi-mondisa-receives-nsf-ate-grant-to-research-educational-experiences-in-the-welding-industry/">U-M Industrial and Operations Engineering</a></p></article>
+   <article class="job"><p class="when">May 2018</p><h3>National Science Foundation funds welder education</h3><p>The college received $224,906 for Advanced Welder Education, one of 70 awards from 240 applications.</p><p class="when">Source: <a href="https://www.monroeccc.edu/news/2018/mccc-receives-nsf-grant">Monroe County Community College</a></p></article>
+   <article class="job"><p class="when">March 2011</p><h3>Nuclear engineering technology program</h3><p>The college and DTE Energy announced a new associate degree program preparing “highly-adaptable energy technicians.”</p><p class="when">Source: <a href="https://www.cbsnews.com/detroit/news/mccc-dte-to-begin-nuclear-engineering-technology-program/">CBS Detroit</a></p></article>
+   <article class="job"><p class="when">2010–2011</p><h3>Welding Center of Expertise at Hurd Road</h3><p>The founders and investors of the former Pump Engineering Inc. donated an off-campus facility at 1004 W. Hurd Road to the college in 2010. In 2011, part of the Community-Based Job Training Grant paid to renovate it as the Welding Center of Expertise.</p><p class="when">Source: <a href="https://www.monroeccc.edu/sites/default/files/divisions/files/APP-SCI-ENG/115-studentpackage.pdf">MCCC welding course package (PDF)</a></p></article>
+   <article class="job"><p class="when">2009</p><h3>Community-Based Job Training Grant</h3><p>The Department of Labor awarded the college a grant in the fourth round of the program.</p><p class="when">Source: <a href="https://www.dol.gov/newsroom/releases/eta/eta20090116-0">U.S. Department of Labor</a></p></article>
+  </div>
+ </section>
+
+ <section id="grants">
+  <h2>Grants</h2>
+  <div class="stack">
+   <p class="prose">Grant funding connected with my work as dean. Some totals are shared with partner institutions.</p>
+   <div class="tbl"><table>
+    <thead><tr><th>Year</th><th>Grant</th><th>Funding</th></tr></thead>
+    <tbody>
+     <tr><td>2026</td><td>Industrial Training and Assessment Center, U.S. Department of Energy. College partner in a University of Wisconsin-Milwaukee consortium. <a href="https://www.monroeccc.edu/news/2026/mccc-offering-free-energy-audits-and-industrial-assessments-to-regional-manufacturers?type=main">Announcement</a></td><td>About $500,000 over three years</td></tr>
+     <tr><td>2021–25</td><td>Michigan Revolution for Electrification of Vehicles. College contact. <a href="https://www.monroeccc.edu/grants">College listing</a></td><td>$130,000</td></tr>
+     <tr><td>2021–24</td><td>H-1B One Workforce, Department of Labor. <a href="https://mcccagora.com/2021/04/01/mccc-granted-250k-for-workforce-development/">News story</a></td><td>$250,000</td></tr>
+     <tr><td>2020–24</td><td>Michigan Apprenticeships: Closing the Skills Gap for Advanced Manufacturing, Department of Labor. College contact. <a href="https://www.monroeccc.edu/grants">College listing</a></td><td>Not shown</td></tr>
+     <tr><td>2020</td><td>NSF/ATE welding education research (award 2000730). Co-PI, with the University of Michigan, Wayne State University and Macomb Community College. <a href="https://www.monroeccc.edu/news/2020/mccc-secures-second-nsf-grant-in-less-than-three-years">Announcement</a></td><td>$799,982 total; $105,027 to the college</td></tr>
+     <tr><td>2018–21</td><td>NSF/ATE Advanced Welder Education (award 1801078). Principal investigator. <a href="https://www.monroeccc.edu/news/2018/mccc-receives-nsf-grant">Announcement</a></td><td>$224,906</td></tr>
+     <tr><td>2018–21</td><td>Advanced Michigan Catalyst, Department of Labor, robotics and automation training. College contact. <a href="https://www.monroeccc.edu/grants">College listing</a></td><td>$6 million total grant</td></tr>
+     <tr><td>2010</td><td>FIPSE 2</td><td>$200,000</td></tr>
+     <tr><td>2009</td><td>FIPSE 1</td><td>$100,000</td></tr>
+     <tr><td>2008</td><td>Department of Labor and Department of Education grants, including the Community-Based Job Training Grant (CBJTG). <a href="https://www.dol.gov/newsroom/releases/eta/eta20090116-0">Department of Labor release</a></td><td>$1.79 million</td></tr>
+     <tr><td>Annual</td><td>Perkins</td><td>About $200,000 a year</td></tr>
+    </tbody>
+   </table></div>
+  </div>
+ </section>
+
+ <section id="experience">
+  <h2>Experience</h2>
+  <div class="stack">
+   <article class="job"><h3>Dean, Applied Science and Engineering Technology Division</h3><p class="when">Monroe County Community College · 2006 to present</p><p>Manage and lead faculty and staff, oversee grants, and develop new programs and facilities.</p></article>
+   <article class="job"><h3>Assistant Professor of Mechanical Engineering Technology</h3><p class="when">California University of Pennsylvania · September 2004 to December 2005</p><p>Responsible for developing the plan to offer a B.S. degree in Mechanical Engineering Technology. Led an NSF/ATE grant for the university with Robert Morris University and Western Pennsylvania community colleges.</p></article>
+   <article class="job"><h3>Faculty, Industrial and Manufacturing Engineering</h3><p class="when">Moraine Park Technical College, Fond du Lac, Wisconsin · September 1991 to September 2004</p><p>Taught production control, quality and metrology, CMM programming, robotics and automation, ergonomics, methods engineering, design of experiments, manufacturing simulation and introduction to engineering.</p></article>
+   <article class="job"><h3>Ergonomics Consultant</h3><p class="when">In-Sink-Erator, Racine, Wisconsin · May to December 1990</p><p>Evaluated the ergonomics of a production line to improve safety and productivity.</p></article>
+   <article class="job"><h3>Energy Auditor</h3><p class="when">U.S. Department of Energy, Greater Milwaukee · September 1989 to September 1991</p><p>Consulted on energy conservation with over 100 companies in two years, producing detailed audit reports with cost savings by category.</p></article>
+   <article class="job"><h3>Production Supervisor, Graduate Engineer</h3><p class="when">Hindustan Motors Ltd, Greater Kolkata · August 1986 to August 1988</p><p>Supervised production on the transmission line, manufacturing gears and transmission components for automobiles.</p></article>
+  </div>
+ </section>
+
+ <section id="education">
+  <h2>Education</h2>
+  <div class="stack">
+   <div class="edu">
+    <div><h3>University of Toledo</h3><p>Doctor of Philosophy (ABD), Higher Education Administration</p><p class="when">2006 to 2014</p></div>
+    <div><h3>University of Wisconsin-Milwaukee</h3><p>Master of Engineering, Industrial Engineering</p><p class="when">1989 to 1991</p></div>
+    <div><h3>University of Wisconsin-Platteville</h3><p>Master of Science, Industrial Technology</p><p class="when">1988 to 1989</p></div>
+    <div><h3>Birla Institute of Technology, Mesra</h3><p>Bachelor of Science, Production Engineering</p><p class="when">1982 to 1986</p></div>
+   </div>
+   <div><h3>Languages</h3><ul class="tags" style="margin-top:.75rem"><li>Hindi: native or bilingual</li><li>Bengali: full professional</li></ul></div>
+  </div>
+ </section>
+
+ <section id="contact">
+  <h2>Contact</h2>
+  <div class="stack">
+   <div class="mail"><span id="addr">peter_fdl@yahoo.com</span><button id="copy" type="button">Copy email</button></div>
+   <p><a href="https://www.linkedin.com/in/parmeshwar-coomar-23966124">Connect on LinkedIn</a></p>
+   <p class="when">Monroe County Community College<br>1555 S. Raisinville Road, Monroe, Michigan</p>
+  </div>
+ </section>
+</main>
+<footer class="wrap">Parmeshwar (Peter) Coomar · Monroe, Michigan</footer>
+<script>
+document.getElementById('copy').addEventListener('click',function(){
+ var b=this,el=document.getElementById('addr');
+ function sel(){var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected'}
+ try{navigator.clipboard.writeText(el.textContent).then(function(){b.textContent='Copied'},sel)}catch(e){sel()}
+});
+</script>
+
+</body>
+</html>
